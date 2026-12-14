@@ -28,7 +28,7 @@ ml = [
 deep = [
   "torch>=2.14,<2.15",
   "torchvision>=0.21,<1",
-  "pillow>=10,<13",
+  "pillow>=10,<14",
 ]
 mamba = [
   "torch>=2.14,<2.15",
