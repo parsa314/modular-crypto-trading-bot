@@ -26,12 +26,12 @@ ml = [
   "catboost>=1.2,<2",
 ]
 deep = [
-  "torch>=2.14,<2.15",
+  "torch>=2.14,<2.17",
   "torchvision>=0.21,<1",
   "pillow>=10,<13",
 ]
 mamba = [
-  "torch>=2.14,<2.15",
+  "torch>=2.14,<2.17",
   "mamba-ssm==2.3.2.post1",
 ]
 rl = [
